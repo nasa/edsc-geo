@@ -13,4 +13,4 @@ npm run prepare
 
 # publish package
 # --access public because scoped packages default to private publishing
-npm publish --access public
+npm stage publish --access public
